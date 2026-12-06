@@ -1,56 +1,324 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Stock Advisor Group – Stock Market Education</title>
-<meta name="description" content="Stock market education and learning community on Telegram. Educational content only.">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-html,body{min-height:100%}
-body{font-family:Roboto,-apple-system,"Segoe UI",Arial,sans-serif;background:linear-gradient(160deg,#050b2e 0%,#0a2a63 55%,#0b4f95 100%);background-attachment:fixed;color:#fff;display:flex;align-items:center;justify-content:center;min-height:100vh;min-height:100dvh;padding:max(16px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom));-webkit-text-size-adjust:100%}
-.card{width:100%;max-width:395px;background:#06122b;border-radius:30px;padding:30px 20px 22px;text-align:center;box-shadow:0 25px 60px rgba(0,0,0,.45)}
-.avatar{width:114px;height:114px;border-radius:50%;border:4px solid #00d9ff;object-fit:cover;display:block;margin:0 auto 18px}
-h1{font-size:clamp(20px,6.2vw,26px);font-weight:800;line-height:1.2;margin-bottom:20px}
-.btn{display:block;width:100%;padding:15px 10px;border-radius:999px;background:linear-gradient(90deg,#00e1ff,#00f5a0);color:#000;font-weight:800;font-size:17px;text-decoration:none;transition:transform .15s}
-.btn:active{transform:scale(.97)}
-.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
-ul{list-style:none;margin:20px 0;display:grid;gap:11px}
-li{font-size:clamp(14px,4.2vw,17px);color:#d8dde8;line-height:1.35}
-#redir{margin:12px 0 8px;font-size:12px;color:#9fb3d1;min-height:20px}
-.disc{font-size:11px;color:#7d889c;line-height:1.5}
-@media(prefers-reduced-motion:reduce){.btn{transition:none}}
-</style>
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1172480435433491');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1172480435433491&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>OFFICIAL CA NITIN | Free Stock Market Education & Chart Analysis</title>
+    <meta name="description" content="Join OFFICIAL CA NITIN on Telegram for daily Nifty & BankNifty educational chart analysis, price action insights, and disciplined risk management.">
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#060B19',
+                            900: '#0B132B',
+                            800: '#131F42',
+                            700: '#1C2D5E'
+                        },
+                        telegram: {
+                            DEFAULT: '#24A1DE',
+                            hover: '#1D8EC6',
+                            glow: 'rgba(36, 161, 222, 0.45)'
+                        },
+                        emerald: {
+                            glow: 'rgba(16, 185, 129, 0.25)'
+                        }
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 4s ease-in-out infinite',
+                        'shimmer': 'shimmer 2.5s infinite linear',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-4px)' },
+                        },
+                        shimmer: {
+                            '0%': { transform: 'translateX(-100%)' },
+                            '100%': { transform: 'translateX(100%)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom Minimal Utilities for Glassmorphism & Glows -->
+    <style>
+        body {
+            background-color: #060B19;
+            color: #F8FAFC;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .bg-grid-pattern {
+            background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        .cta-glow {
+            box-shadow: 0 8px 28px -4px rgba(36, 161, 222, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.15) inset;
+        }
+        .cta-glow:active {
+            transform: scale(0.98);
+        }
+        .card-glass {
+            background: linear-gradient(145deg, rgba(19, 31, 66, 0.72) 0%, rgba(11, 19, 43, 0.85) 100%);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .gold-border {
+            background: linear-gradient(135deg, #F59E0B, #10B981, #24A1DE);
+            padding: 3px;
+        }
+    </style>
 </head>
-<body>
-<main class="card">
-  <img class="avatar" src="https://iili.io/oq0wQJn.jpg" alt="Stock Advisor Group">
-  <h1>𝑺𝑻𝑶𝑪𝑲 𝑨𝑫𝑽𝑰𝑺𝑶𝑹 𝑮𝑹𝑶𝑼𝑷 ™</h1>
-  <a class="btn" href="https://t.me/+OqScNwZKKJFhMzk1" target="_blank" rel="noopener">Join Telegram</a>
-  <ul>
-    <li>📊 Stock Market Education</li>
-    <li>📚 Learn Nifty, BankNifty &amp; Sensex Basics</li>
-    <li>🎓 Beginner-Friendly Learning</li>
-  </ul>
-  <a class="btn" href="https://t.me/+OqScNwZKKJFhMzk1" target="_blank" rel="noopener">Join Telegram</a>
-    <p class="disc">Disclaimer: This page is for educational purposes only and is not investment advice. We are not SEBI registered. Market investments are subject to risk; no profit or return is guaranteed.</p>
-</main>
+<body class="min-h-screen bg-navy-950 bg-grid-pattern flex flex-col items-center justify-between antialiased selection:bg-telegram selection:text-white pb-8 sm:pb-12">
+
+    <!-- Ambient Top Glow -->
+    <div class="fixed top-0 left-1/2 -translate-x-1/2 w-full max-w-[480px] h-72 bg-emerald-500/10 blur-[90px] pointer-events-none z-0"></div>
+    <div class="fixed top-20 left-1/2 -translate-x-1/2 w-72 h-72 bg-telegram/15 blur-[85px] pointer-events-none z-0"></div>
+
+    <!-- Main Mobile-First Container (Centered max-w-480px on Desktop) -->
+    <main class="relative z-10 w-full max-w-[480px] mx-auto px-4 pt-3 sm:pt-6 flex-1">
+
+        <!-- 1. Top Trust & Status Bar -->
+        <div class="flex items-center justify-between bg-navy-900/90 border border-white/10 rounded-full px-3.5 py-1.5 mb-5 shadow-lg">
+            <div class="flex items-center gap-2">
+                <span class="relative flex h-2.5 w-2.5">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+                </span>
+                <span class="text-[11px] font-semibold tracking-wide text-emerald-400 uppercase">Live Market Insights</span>
+            </div>
+            <span class="text-[11px] font-medium text-slate-300 bg-white/5 px-2.5 py-0.5 rounded-full border border-white/5">
+                100% Free Education
+            </span>
+        </div>
+
+        <!-- 2. Hero Profile Card -->
+        <section class="card-glass rounded-3xl p-5 sm:p-6 text-center shadow-2xl relative overflow-hidden mb-4">
+            <!-- Subtle top highlight line -->
+            <div class="absolute top-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-amber-400/50 to-transparent"></div>
+
+            <!-- Circular Logo with Verified Badge -->
+            <div class="relative inline-block mb-3.5 animate-float">
+                <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-full gold-border shadow-xl mx-auto">
+                    <div class="w-full h-full rounded-full overflow-hidden bg-navy-900 flex items-center justify-center">
+                        <img 
+                            src="https://iili.io/oxxi6zv.jpg" 
+                            alt="OFFICIAL CA NITIN Logo" 
+                            class="w-full h-full object-cover"
+                            onerror="this.onerror=null; this.src='https://placehold.co/200x200/0B132B/F59E0B?text=CA+NITIN';"
+                        >
+                    </div>
+                </div>
+                <!-- Verified Checkmark Badge -->
+                <div class="absolute bottom-0.5 right-0.5 bg-navy-950 rounded-full p-0.5 shadow-md" title="Verified Channel">
+                    <svg class="w-7 h-7 text-telegram" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1.9 14.7l-3.8-3.8 1.41-1.41 2.39 2.39 5.39-5.39 1.41 1.41-6.8 6.8z"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Channel Name & Subscriber Count -->
+            <div class="space-y-1.5 mb-4">
+                <h1 class="font-display text-2xl sm:text-[26px] font-extrabold tracking-tight text-white flex items-center justify-center gap-1.5">
+                    OFFICIAL CA NITIN
+                </h1>
+                
+                <div class="inline-flex items-center gap-2 bg-amber-500/10 border border-amber-400/25 rounded-full px-3.5 py-1">
+                    <svg class="w-3.5 h-3.5 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-3a5.972 5.972 0 00-.75-2.906A3.005 3.005 0 0119 15v3h-3zM4.75 12.094A5.973 5.973 0 004 15v3H1v-3a3 3 0 013.75-2.906z"/>
+                    </svg>
+                    <span class="text-xs font-semibold text-amber-300 tracking-wide">45,000+ Active Learners & Traders</span>
+                </div>
+            </div>
+
+            <!-- Value-Driven Headline (Meta Policy Safe) -->
+            <h2 class="font-display text-lg sm:text-xl font-bold text-slate-100 leading-snug mb-2">
+                Master Pure <span class="text-emerald-400">Price Action</span> & Daily <span class="text-amber-400">Nifty / BankNifty</span> Chart Analysis
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-300/90 leading-relaxed mb-5 px-1">
+                Learn institutional chart levels, disciplined risk management, and real-time market structure updates directly on Telegram.
+            </p>
+
+            <!-- Primary CTA Button -->
+            <a 
+                href="https://t.me/+6q-J0l1syTNlMjVl" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                onclick="handleJoinClick()"
+                class="group relative w-full flex items-center justify-center gap-3 bg-gradient-to-r from-[#24A1DE] via-[#1E96D1] to-[#1787C0] hover:from-[#29ACEB] hover:to-[#1D93CE] text-white font-display font-bold text-base sm:text-[17px] py-4 px-6 rounded-2xl cta-glow animate-pulse-slow transition-all duration-200 overflow-hidden"
+            >
+                <!-- Shimmer Effect -->
+                <div class="absolute inset-0 -translate-x-full group-hover:animate-shimmer bg-gradient-to-r from-transparent via-white/25 to-transparent pointer-events-none"></div>
+                
+                <!-- Telegram Paper Plane SVG -->
+                <svg class="w-6 h-6 shrink-0 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                </svg>
+                <span>JOIN FREE TELEGRAM CHANNEL</span>
+            </a>
+
+            <!-- Subtle Sub-CTA Reassurance -->
+            <div class="mt-3 flex flex-col items-center">
+                <p class="text-[11px] text-slate-400 flex items-center justify-center gap-1.5">
+                    <svg class="w-3.5 h-3.5 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                    </svg>
+                    <span>Instant Access • No Paid Fees • Opens in Telegram App</span>
+                </p>
+            </div>
+        </section>
+
+        <!-- 3. Highlights Strip -->
+        <section class="grid grid-cols-2 gap-2.5 mb-4">
+            <div class="bg-navy-900/80 border border-white/10 rounded-2xl p-3 flex items-center gap-2.5">
+                <div class="w-8 h-8 rounded-xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center shrink-0 text-emerald-400">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                </div>
+                <div class="text-left">
+                    <div class="text-xs font-bold text-white leading-tight">Pre-Open Analysis</div>
+                    <div class="text-[10px] text-slate-400">Daily before 9:00 AM</div>
+                </div>
+            </div>
+            <div class="bg-navy-900/80 border border-white/10 rounded-2xl p-3 flex items-center gap-2.5">
+                <div class="w-8 h-8 rounded-xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center shrink-0 text-amber-400">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                </div>
+                <div class="text-left">
+                    <div class="text-xs font-bold text-white leading-tight">Zero Spam Feed</div>
+                    <div class="text-[10px] text-slate-400">100% Pure Learning</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Value Proposition Cards (What You Get Inside) -->
+        <section class="mb-5">
+            <div class="flex items-center justify-between mb-3 px-1">
+                <h3 class="font-display text-sm font-bold uppercase tracking-wider text-slate-300">
+                    What You Will Learn Inside
+                </h3>
+                <span class="text-[11px] font-medium text-emerald-400">3 Core Pillars</span>
+            </div>
+
+            <div class="space-y-2.5">
+                <!-- Card 1 -->
+                <div class="card-glass rounded-2xl p-3.5 flex items-start gap-3.5 transition-transform duration-200 hover:border-emerald-500/30">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500/20 to-emerald-600/5 border border-emerald-500/30 flex items-center justify-center shrink-0 text-emerald-400 mt-0.5">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h4 class="font-display text-sm font-bold text-white mb-0.5">Daily Chart Levels & Price Action</h4>
+                        <p class="text-xs text-slate-300/85 leading-relaxed">
+                            Clear Nifty & BankNifty support, resistance, and institutional demand-supply zones shared before market open.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card-glass rounded-2xl p-3.5 flex items-start gap-3.5 transition-transform duration-200 hover:border-amber-500/30">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-500/20 to-amber-600/5 border border-amber-500/30 flex items-center justify-center shrink-0 text-amber-400 mt-0.5">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h4 class="font-display text-sm font-bold text-white mb-0.5">Risk Management & Discipline</h4>
+                        <p class="text-xs text-slate-300/85 leading-relaxed">
+                            Learn capital preservation, strict stop-loss discipline, and position sizing to build long-term consistency.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card-glass rounded-2xl p-3.5 flex items-start gap-3.5 transition-transform duration-200 hover:border-telegram/30">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-telegram/20 to-blue-600/5 border border-telegram/30 flex items-center justify-center shrink-0 text-telegram mt-0.5">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h4 class="font-display text-sm font-bold text-white mb-0.5">Live Market Educational Insights</h4>
+                        <p class="text-xs text-slate-300/85 leading-relaxed">
+                            Real-time chart case studies, breakout logic, and market structure updates to sharpen your independent analysis.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Meta Ads & SEBI Compliance Disclaimer Footer -->
+        <footer class="border-t border-white/10 pt-4 pb-2 text-center space-y-2.5">
+            <div class="bg-navy-900/70 border border-white/5 rounded-xl p-3 text-left">
+                <p class="text-[11px] leading-relaxed text-slate-400">
+                    <strong class="text-slate-200">Disclaimer:</strong> We are not SEBI registered. All posts are for educational and learning purposes only. Consult your financial advisor before investing.
+                </p>
+                <p class="text-[10px] leading-relaxed text-slate-500 mt-1.5">
+                    Trading and investing in the stock market involve financial risk. Past performance or historical chart studies do not guarantee future results. This page is not affiliated with Meta Platforms, Inc. or Telegram Messenger Inc.
+                </p>
+            </div>
+            <p class="text-[11px] text-slate-500 font-medium">
+                &copy; <span id="year"></span> OFFICIAL CA NITIN. All Rights Reserved.
+            </p>
+        </footer>
+    </main>
+
+    <!-- Toast Feedback Notification (Replaces any browser alerts) -->
+    <div id="toast-feedback" class="fixed top-4 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-all duration-300 transform -translate-y-2">
+        <div class="bg-emerald-500 text-navy-950 font-display font-bold text-xs px-4 py-2.5 rounded-full shadow-2xl flex items-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+            </svg>
+            <span>Opening OFFICIAL CA NITIN on Telegram...</span>
+        </div>
+    </div>
+
+    <!-- Lightweight Conversion & UX Script (No auto-redirect or timers) -->
+    <script>
+        // Set dynamic footer year
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Smooth visual toast feedback + Meta Pixel Lead hook if present
+        function handleJoinClick() {
+            const toast = document.getElementById('toast-feedback');
+            if (toast) {
+                toast.classList.remove('opacity-0', '-translate-y-2');
+                toast.classList.add('opacity-100', 'translate-y-0');
+                setTimeout(() => {
+                    toast.classList.remove('opacity-100', 'translate-y-0');
+                    toast.classList.add('opacity-0', '-translate-y-2');
+                }, 3000);
+            }
+
+            // Fire Meta Pixel event safely if user adds fbq script later
+            if (typeof window.fbq === 'function') {
+                try {
+                    window.fbq('track', 'Lead', { content_name: 'OFFICIAL CA NITIN Telegram' });
+                } catch (e) {}
+            }
+        }
+    </script>
 </body>
 </html>
